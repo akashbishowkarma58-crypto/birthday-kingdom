@@ -1,0 +1,274 @@
+/* ================= GLOBAL ================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ffe6f2,#ffd4eb,#fff0f8);
+min-height:100vh;
+overflow-x:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:30px;
+}
+
+/* ================= PAGE SYSTEM ================= */
+
+.page{
+display:none;
+width:100%;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+}
+
+.page.active{
+display:flex;
+}
+
+/* ================= GLASS CARD ================= */
+
+.glass{
+width:95%;
+max-width:720px;
+background:rgba(255,255,255,.55);
+backdrop-filter:blur(18px);
+padding:35px;
+border-radius:30px;
+box-shadow:0 20px 45px rgba(255,105,180,.18);
+text-align:center;
+animation:fadeUp .5s ease;
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* ================= TITLES ================= */
+
+.title{
+font-family:'Playfair Display',serif;
+font-size:3rem;
+color:#ff4f96;
+margin-bottom:10px;
+}
+
+.subtitle{
+font-size:18px;
+color:#7c5570;
+margin-bottom:25px;
+line-height:1.7;
+}
+
+/* ================= SIR NIBBLES ================= */
+
+.hamster{
+margin:25px 0;
+}
+
+.hamster img{
+width:260px;
+max-width:100%;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(255,105,180,.3);
+animation:float 4s ease-in-out infinite;
+}
+
+/* ================= HERO SINGER ================= */
+
+.heroSinger{
+margin:20px 0;
+}
+
+.heroSinger img{
+
+width:320px;
+max-width:100%;
+border-radius:25px;
+animation:float 4s ease-in-out infinite;
+filter:drop-shadow(0 15px 25px rgba(255,105,180,.25));
+
+}
+
+/* ================= FLOAT ================= */
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+/* ================= DIALOGUE ================= */
+
+.dialogue{
+
+background:white;
+padding:20px;
+border-radius:20px;
+margin:25px 0;
+line-height:1.8;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.dialogue h2{
+
+color:#ff4f96;
+margin-bottom:12px;
+
+}
+
+/* ================= BUTTONS ================= */
+
+button{
+
+padding:16px 35px;
+border:none;
+border-radius:50px;
+background:#ff5da8;
+color:white;
+font-size:17px;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+margin-top:15px;
+
+}
+
+button:hover{
+
+background:#ff3d91;
+transform:translateY(-4px);
+
+}
+
+button:disabled{
+
+background:#d6b6c8;
+cursor:not-allowed;
+transform:none;
+
+}
+
+/* ================= INPUT ================= */
+
+input{
+
+width:100%;
+padding:16px;
+border:none;
+border-radius:15px;
+margin:20px 0;
+font-size:16px;
+outline:none;
+
+}
+
+#message{
+
+margin-top:15px;
+font-weight:600;
+color:#ff3d91;
+
+}
+
+/* ================= MUSIC PLAYER ================= */
+
+.musicPlayer{
+
+margin:25px 0;
+
+}
+
+.musicPlayer h3{
+
+color:#ff4f96;
+margin-bottom:12px;
+
+}
+
+.musicPlayer audio{
+
+width:100%;
+border-radius:15px;
+
+}
+
+/* ================= MEMORY PHOTO ================= */
+
+.memoryPhoto{
+
+width:100%;
+max-width:360px;
+display:block;
+margin:25px auto;
+border-radius:25px;
+box-shadow:0 12px 30px rgba(255,105,180,.25);
+
+}
+
+/* ================= MAP BUTTONS ================= */
+
+.places{
+
+display:grid;
+gap:15px;
+margin-top:30px;
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:700px){
+
+.title{
+
+font-size:2.2rem;
+
+}
+
+.glass{
+
+padding:25px;
+
+}
+
+.hamster img,
+.heroSinger img{
+
+width:230px;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+}

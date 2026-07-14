@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Birthday Kingdom</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="sparkles"></div>
+<div id="petals"></div>
+
+<!-- ================= INTRO ================= -->
+
+<section id="introPage" class="page active">
+
+<div class="glass">
+
+<h1 class="title">
+🌸 The Birthday Kingdom 🌸
+</h1>
+
+<p class="subtitle">
+A magical birthday adventure awaits...
+</p>
+
+<div class="hamster">
+
+<img
+src="https://files.catbox.moe/kwpbbl.jpg"
+alt="Sir Nibbles">
+
+</div>
+
+<div class="dialogue">
+
+<h2>🐹 Sir Nibbles</h2>
+
+<p>
+
+Welcome, Your Majesty.
+
+Today is no ordinary day. AJA BUDDAYYY HOOOOO.
+
+Somewhere inside this kingdom,
+there are memories waiting to be discovered.
+
+Only Diskya the Muduli can unlock them...
+
+</p>
+
+</div>
+
+<button id="enterBtn">
+✨ Enter The Kingdom ✨
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= PASSWORD ================= -->
+
+<section id="passwordPage" class="page">
+
+<div class="glass">
+
+<h2>🔐 Royal Gate</h2>
+
+<p>
+
+🐹 Sir Nibbles whispers...
+
+<br><br>
+
+"The answer isn't hidden far away...
+
+it's written on today's calendar."
+
+📅✨
+
+</p>
+
+<input
+id="password"
+type="password"
+placeholder="Enter Password">
+
+<button id="unlockBtn">
+Unlock
+</button>
+
+<p id="message"></p>
+
+</div>
+
+</section>
+
+<!-- ================= MAP ================= -->
+
+<section id="kingdomPage" class="page">
+
+<div class="glass">
+
+<h1>
+🗺️ The Birthday Kingdom
+</h1>
+
+<p>
+Congratulations!
+</p>
+
+<p>
+
+The Royal Gate has opened.
+
+Choose your first destination.
+
+</p>
+
+<div class="places">
+
+<button id="lotusBtn">
+
+🌷 Lotus Garden
+
+</button>
+
+<button id="chocolateBtn">
+
+🍫 Chocolate Cave
+
+</button>
+
+<button disabled>
+
+🎠 Memory Carousel
+
+</button>
+
+<button disabled>
+
+ Secret treasure Castle
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= MUSIC PAGE ================= -->
+
+<section id="musicPage" class="page">
+
+<div class="glass">
+
+<h1>
+🎤 <CHOTU EMO DA SINGURR>
+</h1>
+
+<p class="subtitle">
+
+Before every magical adventure...
+
+there must be a soundtrack.
+
+</p>
+
+<div class="heroSinger">
+
+<img
+src="https://os.md/4KJBR.png"
+alt="Birthday Singer">
+
+</div>
+
+<div class="dialogue">
+
+<h2>🎵 CHOTU EMO DA SINGURR</h2>
+
+<p>
+
+Every kingdom deserves its own anthem.
+
+Press play...
+
+and hear this lil emo cooking w her mic ...
+
+Then let the adventure begin.
+
+</p>
+
+</div>
+
+<div class="musicPlayer">
+
+<h3>
+🎵 Now Playing
+</h3>
+
+<audio
+id="birthdayMusic"
+controls
+loop>
+
+<source
+src="https://file.garden/alYV0_hXNQXOj7lk/DANIEL%20-%20%20Lily%20of%20the%20Valley.mp3"
+type="audio/mpeg">
+
+Your browser does not support the audio element.
+
+</audio>
+
+</div>
+
+<button id="startAdventure">
+
+🌸 Let's Begin The Adventure 🌸
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= LOTUS GARDEN ================= -->
+
+<section id="lotusGarden" class="page">
+
+<div class="glass">
+
+<h1>🌷 Lotus Garden</h1>
+
+<p>
+Welcome to the most beautiful garden in the Birthday Kingdom.
+</p>
+
+<img
+src="https://os.md/2CJJMYV.jpg"
+class="memoryPhoto"
+alt="Lotus Garden Memory">
+
+<h2>🐱 The Garden Guardian</h2>
+
+<p>
+
+One day, a tiny cat wandered into her beautiful garden.
+
+Instead of sending it away...
+
+she adopted it.
+
+Now the poor little fellow lives there,
+eats there,
+sleeps there...
+
+and according to the Queen,
+
+it also does all the heavy gardening work. 🌸😂
+
+Be careful if you ever visit...
+
+you might become the next gardener.
+
+</p>
+
+<button id="nextMemory">
+
+Continue ➜
+
+</button>
+
+</div>
+
+</section>
+  <!-- ================= CHOCOLATE CAVE ================= -->
+
+<section id="chocolateCave" class="page">
+
+<div class="glass">
+
+<h1>🍫 Chocolate Cave</h1>
+
+<p>
+Deep inside the Birthday Kingdom lies the sweetest cave of all...
+</p>
+
+<img
+src="https://os.md/H9YMJRUY.jpg"
+class="memoryPhoto"
+alt="Chocolate Cave">
+
+<h2>💪 Lady Choco</h2>
+
+<p>
+
+Every single chocolate in this cave is protected by Lady Choco.
+
+Many brave adventurers have tried to steal just one...
+
+None have succeeded.
+
+Why?
+
+Take one look at those legendary biceps. 💪😂  OOLALALA
+
+One wrong move... and shes gon suffocate you in those huge biceps
+
+and you'll be launched straight back to the Kingdom entrance.
+
+So enjoy looking at the chocolates...
+
+but DON'T even think about touching them.
+
+</p>
+
+<button id="nextCarousel">
+
+Continue ➜
+
+</button>
+
+</div>
+
+</section>
+  <!-- ================= MEMORY CAROUSEL ================= -->
+
+<section id="memoryCarousel" class="page">
+
+<div class="glass">
+
+<h1>🎠 Memory Carousel</h1>
+
+<p>
+Every kingdom has memories worth keeping forever...
+</p>
+
+<img
+src="https://os.md/S95S328XU.jpg"
+class="memoryPhoto"
+alt="Memory One">
+
+<h2>🌸 A Beautiful Memory</h2>
+
+<p>she carries a half cut boiled egg on her ear.rumours tell that this iconic picture is going to replace  The Monalisa on whatever museum of france that is lmao. um tei ho aba tala
+</p>
+
+<hr style="margin:30px 0;">
+
+<img
+src="https://os.md/2SPHJAVS76R.jpg"
+class="memoryPhoto"
+alt="Memory Two">
+
+<h2>🥺 A Little Sad?</h2>
+
+<p>
+yo chi hamro mrs saddie ho. . she hasnt been to the toilet since two weeks thats why the face looks like that hahaha.actually she hasnt even taken a shower for a month now(she smells awful yk that ew) um aba arko don🌸
+</p>
+
+<hr style="margin:30px 0;">
+
+<img
+src="https://os.md/FVRGVSMS2HBK.jpg"
+class="memoryPhoto"
+alt="Memory Three">
+
+<h2>😂 SIKE!</h2>
+
+<p>
+You thought she was going to stay sad?
+
+Nope. she js pooped in that place she claims to be a kitchen th. and u cant unsee that fatless  unbloated glowing beautiful face and those hair in supreme glow and flow w that lovely and enchanting gesture w those soft hands of this creature
+
+She changed her mood in record time.
+
+Swag mode activated. 😎✨
+</p>
+
+<button id="nextQueen">
+
+👑 Meet the Queen ➜
+
+</button>
+
+</div>
+
+</section>
+  <!-- ================= QUEEN OF THE KINGDOM ================= -->
+
+<section id="queenPage" class="page">
+
+<div class="glass">
+
+<h1>👑 The Queen of the Birthday Kingdom</h1>
+
+<p>
+At the very heart of this kingdom lives its one and only Queen.
+</p>
+
+<img
+src="https://i.postimg.cc/RC8Z5VnK/IMG-20251104-221626-607.jpg"
+class="memoryPhoto"
+alt="The Queen">
+
+<h2>🌸 Her Majesty</h2>
+
+<p>
+
+Every kingdom has a ruler...
+
+Someone who fills it with laughter,
+kindness,
+and just the right amount of chaos.(IDK WHY SHES DOIN THE DIL DOLA RE DOLA STEP HERE RN THOUGH LMAOOOOOO) but whatever that smile shines like the brightest star in the sky 
+
+Every flower blooms a little brighter when she's around.
+
+Every memory becomes a little more special because she was part of it.
+
+And that's why...
+
+this kingdom will always have only one Queen. 👑🌸
+
+</p>
+
+<div class="dialogue">
+
+<h2>HAPPY BIRTHDAYYYYY AGAIN</h2>
+
+<p>
+
+OKK SO yea this was it. your js getting a year closer to death sad.  but no jokes aparthappy birthday and yea maybe this was the equivalent of the letter you had in those 18 reel(crying emoji) and shit I forgot to mention the blue lays in this website (sad emog) but nvm❤️
+
+</p>
+
+</div>
+
+<button id="finishBtn">
+
+🎉 Finish The Adventure 🎉
+
+</button>
+
+</div>
+
+</section>
+  <!-- ================= FINAL PAGE ================= -->
+
+<section id="finalPage" class="page">
+
+<div class="glass">
+
+<h1 class="title">
+🎉 Happy Birthday! 🎉
+</h1>
+
+<p class="subtitle">
+
+Thank you for exploring...
+
+The Birthday Kingdom.
+
+</p>
+
+<div class="dialogue">
+
+<p>
+
+Every flower you discovered...
+
+Every chocolate that survived your journey...
+
+Every memory hidden inside this kingdom...
+
+was placed here just for you.
+
+
+Happy Birthday once again.
+
+May this year bring you happiness,
+good health,
+success,
+and countless beautiful memories.
+
+🌸❤️
+
+</p>
+
+</div>
+
+<h2>
+
+🌸 THE END 🌸
+
+</h2>
+
+<p>
+
+(You can close the book now...
+but this web stays here .)
+
+</p>
+
+</div>
+
+</section>
+<script src="script.js"></script>
+
+</body>
+
+</html>
